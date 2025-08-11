@@ -1,0 +1,304 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(../img/dark-blue-gradient-background-abstract-260nw-2176013581.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: inherit;
+}
+
+
+.logo {
+    height: 120px;
+    width: 120px;
+    margin-bottom: 0px;
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-top: 3px;
+}
+
+
+.log-sign {
+    padding: 10px 20px;
+    background-color: white;
+    border: none;
+    color: black;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-block; 
+    margin-top: 5px; 
+    border-radius: 20px;
+    margin-bottom: 10px;
+    font-weight: bolder;
+}
+
+.button-a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.btn1 {
+    text-align: right; 
+    margin-right: 10px; 
+    font-size: 20px;
+}
+
+.btn1 a{
+   
+    text-decoration: none;
+    color: black;
+    
+
+}
+
+.btn1 p {
+    margin: 0; 
+    display: block; 
+}
+
+.log-sign:hover {
+    background-color: rgb(178, 174, 174);
+}
+
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 30px;
+    margin-top: none;
+    margin-bottom: none;
+}
+
+
+.container {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+ul {
+    display: flex;
+    list-style-type: none;
+    background-color: rgb(32, 31, 31);
+    padding: 10px 10px;
+    margin-top: 0px;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-left: 50px;
+}
+
+li a:hover {
+    color: red;
+}
+
+
+
+.dashboard-body {
+    background-color: white;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1100px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-top: 50px;
+    margin-top: 20px;
+}
+
+/* Top stats section */
+.top-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.card {
+    width: 30%;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.sign-ups {
+    background-color: #3498db;
+    color: white;
+}
+
+.revenue {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.open-tickets {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.card .number {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.card .percentage {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Bottom section with chart and notifications */
+.bottom-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.chart, .notifications {
+    width: 48%;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.bar-chart {
+    height: 150px;
+    background-color: #e4e4e4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    color: #555;
+}
+
+.notifications ul {
+    list-style-type: none;
+}
+
+.notifications ul li {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.notifications ul li span {
+    color: gray;
+    font-size: 0.8rem;
+}
+
+.notifications ul li a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+}
+
+
+
+
+
+/* Footer */
+.container-3{
+    display: flex;
+    background-color:aliceblue;
+    margin-top: 100px;
+    padding-top: 20px;
+    gap: 90px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text-box-div{
+
+    margin-right: 20px;
+    
+    
+}
+
+.image-2 img{
+    margin-left: 20px;
+    
+    
+    
+ }
+
+
+.textbox{
+    width: 300px;
+    height: 30px;
+    border-width: 2px;
+}
+.btn3{
+    height: 35px;
+    width: 80px;
+    border: none;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+.btn3:hover{
+    background-color: grey;
+}
+
+.footer{
+    background-color: aliceblue;
+}
+
+.end{
+    display: flex;
+    
+    justify-content: space-between;
+    
+}
+
+.copy{
+    margin-left: 20px;
+    margin-top: 0px;
+}
+
+.t-p{
+    display: flex;
+    gap: 10px;
+    margin-right: 20px;
+}
+
+.tabler{
+
+    border-color: aqua;
+    background-color: darkgray;
+
+}
+
+.body_topic{
+
+    color: #e4e4e4;
+}

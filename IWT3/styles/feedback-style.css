@@ -1,0 +1,63 @@
+.feedback-container {
+    margin: 50px auto;
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 700px;
+}
+
+.feedback-container h1 {
+    font-size: 40px;
+}
+
+.feedback-container p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.contact-method {
+    text-align: center;
+    font-size: 18px;
+}
+
+.contact-method .icon {
+    font-size: 24px;
+    display: block;
+}
+
+.feedback-form {
+    display: grid;
+    gap: 15px;
+}
+
+.feedback-form input, 
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.feedback-form button {
+    padding: 10px;
+    background-color: orange;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.feedback-form button:hover {
+    background-color: darkorange;
+}
+
+

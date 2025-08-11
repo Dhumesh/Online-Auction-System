@@ -1,0 +1,68 @@
+.profile {
+    background-color: #fff;
+    padding: 30px;
+    max-width: 600px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.prof-h {
+    font-size: 32px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.prof-p {
+    font-size: 20px;
+    color: #555;
+    margin: 10px 0;
+    font-family: 'Arial', sans-serif;
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.Update-delete-btn {
+    display: flex;
+    justify-content: center; 
+    gap: 20px; 
+    margin-top: 20px; 
+}
+
+.update-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    background-color: #45af25;
+    color: #fff;
+    width: 150px; 
+}
+
+.update-btn:hover {
+    background-color: #76ef1a;
+}
+
+input[type="submit"] {
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    background-color: #b41d12;
+    color: #fff;
+    width: 150px; 
+}
+
+input[type="submit"]:hover {
+    background-color: #f14240;
+}
+
+a {
+    text-decoration: none; 
+}

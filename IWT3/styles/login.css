@@ -1,0 +1,49 @@
+.signup{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 200px;
+    background-color: rgb(202, 200, 228);
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+h1,p{
+    font-weight: bold;
+}
+
+.side-div-login{
+    font-size: 40px;
+}
+
+form h1{
+    font-size: 50px;
+}
+
+.u-p-btn{
+   
+    border-radius: 10px;
+    width:300px;
+    height: 30px;
+}
+
+input{
+    margin-top: 15px;
+}
+
+.login-btn{
+    width: 150px;
+    height: 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: rgb(15, 5, 201);
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn:hover{
+    background-color: rgb(65, 65, 65);
+}
